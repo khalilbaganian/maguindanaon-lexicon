@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  color: #1f2937;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 2rem;
+}
+
+.container {
+  width: min(700px, 100%);
+  text-align: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .75rem;
+  color: #64748b;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.description {
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  color: #475569;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.search-box {
+  margin-bottom: 3rem;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 1rem 1.4rem;
+
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 20px;
+
+  background: rgba(255,255,255,.55);
+  backdrop-filter: blur(18px);
+
+  font-size: 1rem;
+
+  outline: none;
+
+  transition: .25s;
+}
+
+.search-box input:focus {
+  border-color: #6366f1;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(99,102,241,.15);
+}
+
+.discover {
+  background: rgba(255,255,255,.45);
+  backdrop-filter: blur(24px);
+
+  border: 1px solid rgba(255,255,255,.35);
+
+  border-radius: 24px;
+
+  padding: 2rem;
+
+  box-shadow: 0 20px 45px rgba(15,23,42,.08);
+}
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .72rem;
+  color: #64748b;
+}
+
+.discover h2 {
+  font-size: 2rem;
+  margin: .8rem 0;
+}
+
+.definition {
+  color: #475569;
+  margin-bottom: .8rem;
+}
+
+.source {
+  color: #94a3b8;
+  margin-bottom: 1.8rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+
+  padding: .9rem 1.4rem;
+
+  background: #4f46e5;
+  color: white;
+
+  font-size: .95rem;
+  cursor: pointer;
+
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(79,70,229,.25);
+}
